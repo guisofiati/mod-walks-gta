@@ -1,0 +1,63 @@
+Mod Walks v1 (+26 estilos de walks)
+
+------- Instalação: -------
+
+Requisito: CLEO 4 instalado no seu GTA San Andreas.
+
+Há várias formas de instalar:
+
+Extraia a pasta "walks" para dentro do seu modloader (melhor forma)
+Extraia a pasta "walks" e jogue o arquivo .cs de dentro da pasta CLEO para a CLEO do seu GTA.
+Extraia a pasta "walks" e mova a pasta CLEO para a raiz do seu GTA.
+
+------- Usando os walks: -------
+
+Mod Walks v1 (+26 estilos de andar!!!)
+
+------- Instalação: -------
+
+Requisito: CLEO 4 instalado no seu GTA San Andreas.
+
+Há várias formas de instalar:
+
+Extraia a pasta "walks" para dentro do seu modloader (melhor forma)
+Extraia a pasta "walks" e jogue o arquivo .cs de dentro da pasta CLEO para a CLEO do seu GTA.
+Extraia a pasta "walks" e mova a pasta CLEO para a raiz do seu GTA.
+
+------- Usando os walks: -------
+
+Segure a combinação de teclas para executar o walk:
+
+Espaço + 1 = WOMAN_WALKNORM (mulher andando normal)
+Espaço + 2 = WOMAN_WALKSEXY (mulher andando sexy)
+Espaço + 3 = WOMAN_WALKSHOP (mulher andando de compras)
+Espaço + 4 = WOMAN_WALKBUSY (mulher andando apressada)
+Espaço + 5 = WOMAN_WALKPRO (mulher andando profissional)
+Espaço + 6 = WOMAN_WALKOLD (mulher idosa andando)
+Espaço + 7 = WALK_FAT (andar de gordo)
+Espaço + 8 = WOMAN_RUNPANIC (mulher correndo em pânico)
+Espaço + 9 = RUN_FATOLD (idoso gordo correndo)
+
+Alt esquerdo + 1 = WALK_GANG1 (andar de gangster 1)
+Alt esquerdo + 2 = WALK_GANG2 (andar de gangster 2)
+Alt esquerdo + 3 = WALK_OLD (andar de idoso)
+Alt esquerdo + 4 = WALK_FATOLD (andar de idoso gordo)
+Alt esquerdo + 5 = WALK_DRUNK (andar de bêbado)
+Alt esquerdo + 6 = WALK_SHUFFLE (arrastando os pés)
+Alt esquerdo + 7 = skate_run (correndo de skate)
+Alt esquerdo + 8 = WALK_CIVI (andar de civil)
+Alt esquerdo + 9 = WOMAN_WALKFATOLD (mulher idosa gorda andando)
+
+Shift direito + 1 = WALK_PLAYER (andar de player)
+Shift direito + 2 = WALK_ROCKET (andar com lança-foguetes)
+Shift direito + 3 = WALK_ARMED (andar armado)
+Shift direito + 4 = PARA_steerR_O (pose de paraquedas)
+Shift direito + 5 = WOMAN_walkfatold (mulher idosa gorda andando)
+Shift direito + 6 = BBALL_walk (andar de jogador de basquete)
+Shift direito + 7 = Walk_Wuzi (andar do Wu Zi Mu)
+Shift direito + 8 = girl_01 (andar de garota de negócios)
+
+---------------------------
+
+Autor: Guilherme Sofiati Fantin
+Github: https://github.com/guisofiati
